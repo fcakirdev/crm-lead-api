@@ -1,0 +1,47 @@
+/*
+  PCF stilleri form icinde calisir; sinif adlarini onekle ayirmak sart.
+  "lsc-" oneki olmadan Dataverse'in kendi stilleriyle cakisir.
+*/
+
+.lsc-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 4px 0;
+    font-family: "Segoe UI", -apple-system, sans-serif;
+}
+
+.lsc-track {
+    flex: 1;
+    height: 14px;
+    background: #E8EDF2;
+    border-radius: 7px;
+    overflow: hidden;
+    min-width: 60px;
+}
+
+.lsc-fill {
+    height: 100%;
+    border-radius: 7px;
+    /* Deger degistiginde cubuk animasyonla uzuyor */
+    transition: width 0.35s ease, background-color 0.35s ease;
+}
+
+.lsc-dusuk  { background: #D64545; }
+.lsc-orta   { background: #E8A33D; }
+.lsc-yuksek { background: #2E9E5B; }
+
+.lsc-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #3A4A57;
+    white-space: nowrap;
+    min-width: 52px;
+    text-align: right;
+}
+
+/* Salt okunur formlarda soluk gorunum */
+.lsc-disabled {
+    opacity: 0.55;
+}

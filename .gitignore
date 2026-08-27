@@ -1,0 +1,98 @@
+## ---------------------------------------------------------------------------
+##  GIZLI BILGILER  —  bu bloga her zaman once bak
+## ---------------------------------------------------------------------------
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+!appsettings.Development.example.json
+
+local.settings.json
+*.publishsettings
+*.pubxml.user
+
+# Sertifikalar ve anahtarlar
+*.pfx
+*.snk
+!PluginKey.snk.example
+*.key
+*.pem
+secrets.json
+
+## ---------------------------------------------------------------------------
+##  .NET
+## ---------------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+.vs/
+.vscode/
+!.vscode/extensions.json
+
+# Test ciktilari
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+## ---------------------------------------------------------------------------
+##  Node / PCF
+## ---------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm/
+
+# PCF uretilen dosyalar
+generated/
+*.pcfproj.user
+
+## ---------------------------------------------------------------------------
+##  Azure Functions
+## ---------------------------------------------------------------------------
+bin
+obj
+appsettings.json
+local.settings.json
+.azurefunctions/
+
+## ---------------------------------------------------------------------------
+##  Dataverse / Power Platform
+## ---------------------------------------------------------------------------
+# Paketlenmis solution zip'leri — kaynak olarak unpack edilmis hali tutuluyor
+solutions/**/*.zip
+!solutions/**/README.md
+
+# Power Platform CLI
+.pac/
+
+## ---------------------------------------------------------------------------
+##  Isletim sistemi
+## ---------------------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store

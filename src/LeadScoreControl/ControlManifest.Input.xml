@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="FurkanCakir"
+           constructor="LeadScoreControl"
+           version="0.0.1"
+           display-name-key="LeadScoreControl"
+           description-key="LeadScoreControl description"
+           control-type="standard">
+
+    <property name="scoreValue"
+              display-name-key="Skor"
+              description-key="Sayisal skor degeri"
+              of-type="Whole.None"
+              usage="bound"
+              required="true" />
+
+    <property name="maxValue"
+              display-name-key="UstSinir"
+              description-key="Yuzde hesabinda kullanilacak ust sinir"
+              of-type="Whole.None"
+              usage="input"
+              required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/LeadScoreControl.css" order="1" />
+    </resources>
+
+  </control>
+</manifest>
