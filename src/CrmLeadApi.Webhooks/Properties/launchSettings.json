@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "CrmLeadApi.Webhooks": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7149",
+      "launchBrowser": false
+    }
+  }
+}
